@@ -31,8 +31,6 @@ const NOVOS = [
   "iPhone 17 Pro Max",
   "iPhone 17 Pro",
   "iPhone 17",
-  "iPhone Air",
-  "iPhone 16",
 ];
 
 /* Seminovos — lista de 27/11/2026 */

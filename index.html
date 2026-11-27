@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>iPhone — Global Celulares | Porto Velho</title>
+<meta name="description" content="iPhone 18 Pro, iPhones lacrados e seminovos com saúde da bateria e preço. Global Celulares, Porto Velho - RO.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="img/logo-sq.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1d1d1f; --ink2:#6e6e73; --ink3:#86868b; --line:#d2d2d7;
+  --bg:#fff; --soft:#f5f5f7; --blue:#0071e3; --blue-h:#0077ed; --link:#0066cc;
+  --new:#bf4800; --ok:#1d8a3a; --r:22px;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:hidden;overflow-x:clip}
+body{overflow-x:hidden;overflow-x:clip;width:100%;max-width:100vw}
+main,section,header,footer,.wrap{max-width:100%}
+.store figure,.tile,.card,.lcard,.launch{-webkit-clip-path:inset(0 round var(--r));clip-path:inset(0 round var(--r));isolation:isolate}
+.launch{-webkit-clip-path:none;clip-path:none;overflow:hidden;overflow:clip}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.47;letter-spacing:-.022em;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1024px;margin:0 auto;padding:0 22px}
+.wide{max-width:1260px}
+
+/* ---------- barra global ---------- */
+.gnav{position:sticky;top:0;z-index:50;height:48px;background:rgba(251,251,253,.94);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
+.gnav .wrap{height:100%;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:9px;color:var(--ink);font-weight:600;font-size:15px;letter-spacing:-.01em}
+.brand:hover{text-decoration:none}
+.brand img{width:28px;height:28px;border-radius:7px}
+.gnav nav{display:flex;gap:26px;margin-left:auto}
+.gnav nav a{color:rgba(0,0,0,.8);font-size:12.5px;letter-spacing:-.01em}
+.gnav nav a:hover{color:#000;text-decoration:none}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--blue);color:#fff;border-radius:980px;padding:8px 16px;font-size:14px;font-weight:400;letter-spacing:-.01em;white-space:nowrap}
+.pill:hover{background:var(--blue-h);text-decoration:none}
+.pill.sm{padding:4px 12px;font-size:12px}
+.pill.ghost{background:transparent;color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
+.pill.ghost:hover{background:var(--blue);color:#fff}
+.more{font-size:17px}
+.more::after{content:" ›";font-size:1.15em}
+
+/* ---------- subnav (abas) ---------- */
+.subnav{position:sticky;top:48px;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+.subnav .wrap{display:flex;align-items:center;height:52px;gap:24px}
+.subnav h2{font-size:21px;font-weight:600;letter-spacing:.011em}
+.tabs{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{font-size:12.5px;color:var(--ink);padding:6px 12px;border-radius:980px;white-space:nowrap}
+.tabs a:hover{text-decoration:none;color:var(--link)}
+.tabs a.on{background:var(--ink);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{padding:64px 0 28px;text-align:left}
+.hero h1{font-size:clamp(48px,8vw,80px);font-weight:600;letter-spacing:-.015em;line-height:1.05}
+.hero .lead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.hero p{font-size:clamp(19px,2.3vw,24px);font-weight:600;color:var(--ink);max-width:520px;line-height:1.25;letter-spacing:.005em}
+.hero p span{color:var(--ink2)}
+
+/* ícones de categorias (estilo Apple Store) */
+.cats{display:flex;gap:4px;overflow-x:auto;padding:40px 22px 34px;margin:0 -22px;scrollbar-width:none;scroll-snap-type:x proximity}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:1 0 104px;max-width:140px;text-align:center;color:var(--ink);font-size:14px;font-weight:600;letter-spacing:-.01em;scroll-snap-align:start;padding:6px 4px;border-radius:16px;transition:background .2s}
+.cats a:hover{text-decoration:none;background:var(--soft)}
+.cats .ic{height:78px;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.cats .ic img{max-height:78px;max-width:96px;object-fit:contain}
+.cats .ic img.round{width:78px;height:78px;border-radius:50%;object-fit:cover}
+.cats .ic svg{width:64px;height:64px}
+.iphone-intro{padding:56px 0 0;border-top:1px solid #e8e8ed;scroll-margin-top:100px}
+.iphone-intro .lead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.iphone-intro h2{font-size:clamp(40px,6vw,64px);font-weight:600;letter-spacing:-.015em;line-height:1.05}
+.iphone-intro p{font-size:clamp(17px,2vw,21px);font-weight:600;max-width:440px;line-height:1.3}
+.iphone-intro p span{color:var(--ink2)}
+
+/* blocos das outras categorias */
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.tile{background:#fff;border-radius:var(--r);padding:44px 32px 0;text-align:center;display:flex;flex-direction:column;align-items:center;overflow:hidden;min-height:460px;position:relative;scroll-margin-top:110px}
+.tile h3{font-size:clamp(28px,3.4vw,40px);font-weight:600;letter-spacing:-.003em;line-height:1.1}
+.tile p{color:var(--ink2);font-size:17px;margin:6px 0 18px}
+.tile .act{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:center}
+.tile .ph{flex:1;display:flex;align-items:center;justify-content:center;width:100%;padding:28px 0 36px}
+.tile .ph img{max-height:220px;max-width:85%;object-fit:contain}
+.tile .ph svg{width:170px;height:170px}
+.tile.dark{background:#000 center/cover no-repeat;color:#f5f5f7;justify-content:flex-start}
+.tile.dark::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.15) 60%,rgba(0,0,0,.05))}
+.tile.dark>*{position:relative}
+.tile.dark p{color:#d2d2d7}
+.tile.wide{grid-column:1/-1;min-height:420px}
+.tile .soon{font-size:12px;font-weight:600;color:var(--new);margin-bottom:6px}
+.tile.dark .soon{color:#f5a25d}
+
+/* faixa de modelos estilo Apple */
+.chooser{display:flex;gap:6px;overflow-x:auto;padding:30px 22px 26px;margin:0 -22px;scrollbar-width:none;scroll-snap-type:x proximity}
+.chooser::-webkit-scrollbar{display:none}
+.chooser a{flex:0 0 auto;width:118px;text-align:center;color:var(--ink);font-size:12.5px;scroll-snap-align:start;padding:4px 0}
+.chooser a:hover{text-decoration:none;color:var(--link)}
+.chooser .ph{height:72px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:10px}
+.chooser img{max-height:72px;width:auto;object-fit:contain}
+.chooser b{display:block;font-weight:400}
+.chooser .tag{display:block;color:var(--new);font-size:11px;margin-top:2px}
+
+/* ---------- títulos de seção ---------- */
+section{scroll-margin-top:100px}
+.sec{padding:84px 0}
+.sec.soft{background:var(--soft)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+.sec-head h2{font-size:clamp(32px,4.6vw,48px);font-weight:600;letter-spacing:-.003em;line-height:1.08}
+.sec-head h2 span{color:var(--ink3)}
+.sec-head p{color:var(--ink2);max-width:360px;font-size:17px}
+
+/* ---------- lançamento ---------- */
+.launch{background:#000;color:#f5f5f7;padding:92px 0 0;overflow:hidden;text-align:center}
+.launch .eyebrow{color:#f5a25d;font-size:17px;font-weight:600;letter-spacing:.01em;margin-bottom:6px}
+.launch h2{font-size:clamp(44px,8vw,96px);font-weight:600;letter-spacing:-.015em;line-height:1}
+.launch .sub{font-size:clamp(20px,2.6vw,28px);font-weight:600;color:#a1a1a6;margin-top:14px;letter-spacing:.004em}
+.launch .ctas{display:flex;justify-content:center;gap:16px;margin:28px 0 10px;flex-wrap:wrap}
+.launch .pill.ghost{color:#2997ff;box-shadow:inset 0 0 0 1px #2997ff}
+.launch .pill.ghost:hover{background:#2997ff;color:#fff}
+.launch-img{max-width:820px;margin:44px auto 0;padding:0 22px;position:relative}
+.launch-img img{width:100%;height:auto;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.dots{display:flex;gap:10px;justify-content:center;margin-top:6px}
+.dots i{width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.launch-pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1024px;margin:56px auto 0;padding:0 22px 92px}
+.lcard{background:#161617;border-radius:var(--r);padding:40px 30px 34px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.lcard .ph{height:220px;display:flex;align-items:center;justify-content:center;margin-bottom:26px}
+.lcard .ph img{max-height:220px;width:auto}
+.lcard h3{font-size:clamp(24px,3vw,32px);font-weight:600;letter-spacing:.004em}
+.lcard p{color:#a1a1a6;margin:6px 0 22px;font-size:17px}
+.lcard small{color:#86868b;font-size:12px;margin-top:16px}
+
+/* ---------- grade de produtos ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+.card{background:#fff;border-radius:var(--r);padding:28px 26px 26px;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.sec:not(.soft) .card{background:var(--soft)}
+.card:hover{transform:scale(1.012);box-shadow:2px 4px 16px rgba(0,0,0,.08)}
+.card .ph{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;margin:4px 0 22px}
+.card .ph img{max-height:100%;max-width:100%;object-fit:contain}
+.card .tag{font-size:12px;font-weight:600;color:var(--new);letter-spacing:-.01em;min-height:16px}
+.card .tag.semi{color:var(--ink2)}
+.card h3{font-size:24px;font-weight:600;letter-spacing:.009em;line-height:1.17;margin:4px 0 6px}
+.specs{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;color:var(--ink2);font-size:14px}
+.sw{display:inline-flex;align-items:center;gap:6px}
+.sw i{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
+.batt{margin:16px 0 2px}
+.batt .row{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2);margin-bottom:6px}
+.batt .row b{color:var(--ink);font-weight:600}
+.bar{height:4px;border-radius:4px;background:#e3e3e8;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:4px;background:var(--ok)}
+.bar i.mid{background:#c58b00}
+.badge{display:inline-block;align-self:flex-start;margin-top:12px;font-size:12px;color:var(--ok);background:rgba(29,138,58,.09);padding:3px 9px;border-radius:980px}
+.foot{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:auto;padding-top:22px}
+.price{font-size:14px;color:var(--ink2);line-height:1.25}
+.price b{display:block;white-space:nowrap;font-size:21px;color:var(--ink);font-weight:600;letter-spacing:.01em}
+
+/* filtros dos seminovos */
+.filters{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:26px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1 1 auto}
+.chips::-webkit-scrollbar{display:none}
+.chip{padding:8px 16px;border-radius:980px;font-size:14px;background:var(--soft);color:var(--ink);white-space:nowrap;transition:background .2s}
+.chip:hover{background:#e8e8ed}
+.chip.on{background:var(--ink);color:#fff}
+.search{position:relative;flex:0 1 260px}
+.search input,.sort{width:100%;font:inherit;font-size:14px;border:1px solid var(--line);border-radius:12px;padding:9px 12px 9px 34px;background:#fff;color:var(--ink);outline:none}
+.search input:focus,.sort:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(0,113,227,.18)}
+.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--ink3)}
+.sort{flex:0 0 auto;width:auto;padding-left:12px;appearance:none;padding-right:30px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2386868b' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center}
+.count{font-size:14px;color:var(--ink2);margin-bottom:18px}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink2);padding:60px 0}
+.note{font-size:12px;color:var(--ink3);margin-top:30px;line-height:1.5}
+
+/* ---------- vantagens ---------- */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why div{background:var(--soft);border-radius:var(--r);padding:32px 28px}
+.why svg{width:34px;height:34px;color:var(--ink);margin-bottom:18px}
+.why h3{font-size:21px;font-weight:600;letter-spacing:.011em;margin-bottom:6px}
+.why p{color:var(--ink2);font-size:15px}
+
+/* ---------- rodapé ---------- */
+footer{background:var(--soft);border-top:1px solid var(--line);font-size:12px;color:var(--ink2);padding:22px 0 40px;line-height:1.5}
+footer .cols{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:14px}
+footer b{color:var(--ink);font-weight:600}
+footer a{color:var(--ink)}
+
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.wa-float svg{width:28px;height:28px;color:#fff}
+
+/* fotos da loja */
+.store{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.store figure{border-radius:var(--r);overflow:hidden;background:var(--soft);aspect-ratio:3/2}
+.store figure.big{grid-column:1/-1;aspect-ratio:16/8}
+.store img{width:100%;height:100%;object-fit:cover;will-change:transform}
+
+/* ---------- animações ao rolar ---------- */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s ease,transform 1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+.card.reveal{transform:translateY(50px) scale(.97)}
+.card.reveal.in{transform:none}
+.cats a{opacity:0;transform:translateY(18px) scale(.9);animation:pop .8s cubic-bezier(.16,1,.3,1) forwards;animation-delay:calc(.25s + var(--i)*.07s)}
+@keyframes pop{to{opacity:1;transform:none}}
+.hero h1,.hero p{animation:rise 1.1s cubic-bezier(.16,1,.3,1) both}
+.hero p{animation-delay:.12s}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+.tile .ph img,.lcard .ph img{transition:transform .25s linear}
+.card .ph img{transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.card:hover .ph img{transform:scale(1.05)}
+[data-scroll] img,[data-scroll].scr{will-change:transform}
+@media (prefers-reduced-motion:reduce){
+  .reveal,.card.reveal{opacity:1;transform:none;transition:none}
+  .cats a,.hero h1,.hero p{animation:none;opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+
+@media (max-width:820px){
+  .gnav nav{display:none}
+  .gnav .pill{margin-left:auto}
+  .subnav h2{display:none}
+  .tabs{margin-left:0}
+  .launch-pair{grid-template-columns:1fr}
+  .tiles{grid-template-columns:1fr}
+  .tile{min-height:400px}
+  .why{grid-template-columns:1fr}
+  .store{grid-template-columns:1fr;gap:12px}
+  .store figure.big{aspect-ratio:4/3}
+}
+@media (max-width:560px){
+  .sec{padding:60px 0}
+  .hero{padding-top:40px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .card{min-width:0}
+  .foot .pill{white-space:normal;text-align:center;padding:9px 10px}
+  .price b{white-space:normal}
+  .card{padding:18px 14px 16px;border-radius:18px}
+  .card .ph{margin:2px 0 14px}
+  .card h3{font-size:17px}
+  .specs{font-size:12px;gap:4px 10px}
+  .foot{flex-direction:column;align-items:stretch;padding-top:16px}
+  .price b{font-size:18px}
+  .foot .pill{width:100%}
+  .search{flex:1 1 100%}
+  .sort{flex:1 1 100%;width:100%}
+  .lcard .ph,.lcard .ph img{height:auto;max-height:180px}
+}
+</style>
+</head>
+<body>
+
+<header class="gnav">
+  <div class="wrap wide">
+    <a class="brand" href="#topo"><img src="img/logo-sq.webp" alt="">Global Celulares</a>
+    <nav id="gnav-links"></nav>
+    <a class="pill sm" id="wa-top" href="#">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<div class="subnav">
+  <div class="wrap wide">
+    <h2>iPhone</h2>
+    <div class="tabs" id="tabs">
+      <a href="#lancamento">Lançamento</a>
+      <a href="#novos">Novos lacrados</a>
+      <a href="#seminovos">Seminovos</a>
+      <a href="#mais">Outros produtos</a>
+      <a href="#loja">Visite a loja</a>
+    </div>
+  </div>
+</div>
+
+<main id="topo">
+  <section class="hero">
+    <div class="wrap wide">
+      <div class="lead">
+        <h1>Global Celulares.</h1>
+        <p>O seu próximo Apple está aqui. <span>E muito mais, em Porto Velho.</span></p>
+      </div>
+      <div class="cats" id="cats"></div>
+    </div>
+  </section>
+
+  <section class="iphone-intro" id="iphone">
+    <div class="wrap wide">
+      <div class="lead">
+        <h2>iPhone</h2>
+        <p>Lançamento, lacrados e seminovos. <span>Com preço à vista.</span></p>
+      </div>
+      <div class="chooser" id="chooser"></div>
+    </div>
+  </section>
+
+  <!-- ===== LANÇAMENTO ===== -->
+  <section class="launch" id="lancamento">
+    <div class="wrap">
+      <div class="eyebrow reveal">Lançamento</div>
+      <h2 class="reveal">iPhone 18 Pro</h2>
+      <div class="sub reveal">Já disponível na Global.</div>
+      <div class="ctas reveal">
+        <a class="pill" data-wa="Olá! Quero saber o preço do iPhone 18 Pro / 18 Pro Max." href="#">Consultar preço</a>
+        <a class="pill ghost" data-wa="Olá! Quero dar meu iPhone como parte do pagamento no iPhone 18 Pro." href="#">Usar meu aparelho na troca</a>
+      </div>
+    </div>
+    <div class="launch-img reveal"><img src="img/modelos/18-pro-max.webp" alt="iPhone 18 Pro Max em todas as cores" width="900" height="697"></div>
+    <div class="dots" aria-label="Cores">
+      <i style="background:#2a2a2c" title="Preto"></i><i style="background:#f1f1ef" title="Branco"></i><i style="background:#b8cde0" title="Azul"></i><i style="background:#6b2236" title="Vinho"></i>
+    </div>
+    <div class="launch-pair" id="launch-pair"></div>
+  </section>
+
+  <!-- ===== NOVOS ===== -->
+  <section class="sec soft" id="novos">
+    <div class="wrap wide">
+      <div class="sec-head reveal">
+        <h2>Novos e lacrados. <span>Escolha o seu.</span></h2>
+        <p>Cores e capacidades mudam toda semana. Consulte o que chegou pelo WhatsApp.</p>
+      </div>
+      <div class="grid" id="grid-novos"></div>
+    </div>
+  </section>
+
+  <!-- ===== SEMINOVOS ===== -->
+  <section class="sec" id="seminovos">
+    <div class="wrap wide">
+      <div class="sec-head reveal">
+        <h2>Seminovos. <span>Bateria e preço à vista.</span></h2>
+        <p>Cada aparelho com capacidade, cor e saúde da bateria informadas. Sem surpresa.</p>
+      </div>
+      <div class="filters">
+        <div class="chips" id="chips"></div>
+        <label class="search"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="5.2"/><path d="M11 11l3.5 3.5"/></svg>
+          <input id="q" type="search" placeholder="Buscar modelo, cor, GB" aria-label="Buscar seminovo"></label>
+        <select class="sort" id="sort" aria-label="Ordenar">
+          <option value="modelo">Mais recentes</option>
+          <option value="menor">Menor preço</option>
+          <option value="maior">Maior preço</option>
+          <option value="bateria">Maior bateria</option>
+        </select>
+      </div>
+      <div class="count" id="count"></div>
+      <div class="grid" id="grid-semi"></div>
+      <p class="note">Fotos ilustrativas do modelo, a cor do aparelho está indicada em cada card. Peça fotos reais do seu aparelho pelo WhatsApp. Preços e disponibilidade sujeitos a confirmação.</p>
+    </div>
+  </section>
+
+  <!-- ===== OUTROS PRODUTOS ===== -->
+  <section class="sec soft" id="mais">
+    <div class="wrap wide">
+      <div class="sec-head reveal">
+        <h2>Não é só iPhone. <span>Conheça tudo da Global.</span></h2>
+        <p>Modelos e disponibilidade mudam toda semana. Fale com a equipe e veja o que chegou.</p>
+      </div>
+      <div class="tiles" id="tiles"></div>
+    </div>
+  </section>
+
+  <!-- ===== LOJA ===== -->
+  <section class="sec" id="loja">
+    <div class="wrap wide">
+      <div class="sec-head reveal">
+        <h2>Conheça nossa loja. <span>Esperamos por você.</span></h2>
+        <p>Rua Guanabara, 3224, Liberdade, Porto Velho. <a class="more" href="https://maps.google.com/?q=Rua+Guanabara,+3224,+Liberdade,+Porto+Velho+-+RO" target="_blank" rel="noopener">Traçar rota</a></p>
+      </div>
+      <div class="store">
+        <figure class="big" data-scroll="zoom"><img src="img/loja/fachada-01.webp" alt="Fachada da Global Celulares" loading="lazy"></figure>
+        <figure data-scroll="up"><img src="img/loja/loja-01.webp" alt="Interior da loja com balcão e vitrine" loading="lazy"></figure>
+        <figure data-scroll="up2"><img src="img/loja/loja-02.webp" alt="Corredor da loja com capas e acessórios" loading="lazy"></figure>
+      </div>
+      <div class="sec-head reveal" style="margin-top:84px"><h2>Por que comprar <span>na Global.</span></h2></div>
+      <div class="why">
+        <div class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg><h3>Seu iPhone vale na troca</h3><p>Use seu aparelho atual como parte do pagamento, sujeito à avaliação na loja.</p></div>
+        <div class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg><h3>Atendimento de gente</h3><p>Tire suas dúvidas, peça fotos e vídeos do aparelho antes de vir buscar.</p></div>
+        <div class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><h3>Loja física</h3><p>Rua Guanabara, 3224, Liberdade, Porto Velho. <a class="more" href="https://maps.google.com/?q=Rua+Guanabara,+3224,+Liberdade,+Porto+Velho+-+RO" target="_blank" rel="noopener">Traçar rota</a></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap wide">
+    <div class="cols">
+      <div><b>Global Celulares e Acessórios</b><br>Rua Guanabara, Nº 3224, Bairro Liberdade, Porto Velho - RO</div>
+      <div><a href="#" id="wa-foot">WhatsApp (69) 9251-4144</a></div>
+    </div>
+    iPhone é marca registrada da Apple Inc. A Global Celulares é uma revenda independente. Imagens dos aparelhos meramente ilustrativas.
+  </div>
+</footer>
+
+<a class="wa-float" id="wa-float" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg></a>
+
+<script src="dados.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+const wa = msg => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+const brl = n => n.toLocaleString("pt-BR",{style:"currency",currency:"BRL",minimumFractionDigits:0});
+const img = m => `img/modelos/${IMAGENS[m] || "16"}.webp`;
+const geracao = m => (m.match(/iPhone (\d+)/)||[,0])[1];
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* links gerais de WhatsApp */
+const geral = wa("Olá! Vim pelo catálogo da Global e quero falar sobre iPhone.");
+["#wa-top","#wa-foot","#wa-float"].forEach(s=>{$(s).href=geral;$(s).target="_blank"});
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=wa(a.dataset.wa);a.target="_blank"});
+
+/* categorias: menu do topo, ícones e blocos */
+const ICONE_ACESSORIOS = `<svg viewBox="0 0 64 64" fill="none" stroke="#1d1d1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="8" width="22" height="26" rx="5" fill="#f5f5f7"/><path d="M19 8V3M27 8V3"/><path d="M23 34v8c0 8 6 12 13 12h4c6 0 10-4 10-10V30"/><rect x="45" y="20" width="10" height="10" rx="2.5" fill="#f5f5f7"/><path d="M50 20v-5"/></svg>`;
+const linkCat = c => c.link || "#cat-" + c.id;
+$("#gnav-links").innerHTML = CATEGORIAS.map(c=>`<a href="${linkCat(c)}">${esc(c.nome)}</a>`).join("");
+$("#cats").innerHTML = CATEGORIAS.map(c=>{
+  const ic = !c.img ? ICONE_ACESSORIOS : `<img src="${c.img}" alt="" class="${c.id==="starlink"?"round":""}">`;
+  return `<a href="${linkCat(c)}"><div class="ic">${ic}</div>${esc(c.nome)}</a>`;
+}).join("");
+const ordem = ["ipad","mac","watch","airpods","starlink","acessorios","drones"];
+$("#tiles").innerHTML = ordem.map(id=>CATEGORIAS.find(c=>c.id===id)).filter(Boolean).map(c=>{
+  const dark = c.id==="starlink";
+  const ph = dark ? "" : `<div class="ph">${c.img?`<img src="${c.img}" alt="${esc(c.titulo)}" loading="lazy">`:ICONE_ACESSORIOS}</div>`;
+  return `<article class="tile reveal ${dark?"dark wide":""}" id="cat-${c.id}" ${dark?`style="background-image:url('${c.img}')"`:""}>
+    <div class="soon">Sob consulta</div>
+    <h3>${esc(c.titulo)}</h3>
+    <p>${esc(c.texto)}</p>
+    <div class="act"><a class="pill" target="_blank" href="${wa(c.msg)}">Consultar</a></div>
+    ${ph}
+  </article>`;
+}).join("");
+
+/* faixa de modelos */
+const chooser = [
+  {n:"iPhone 18 Pro",i:"18-pro",h:"#lancamento",t:"Novo"},
+  {n:"iPhone 18 Pro Max",i:"18-pro-max",h:"#lancamento",t:"Novo"},
+  ...NOVOS.map(n=>({n,i:IMAGENS[n],h:"#novos"})),
+  {n:"Seminovos",i:"15-pro-max",h:"#seminovos",t:`${SEMINOVOS.length} aparelhos`},
+];
+$("#chooser").innerHTML = chooser.map(c=>`<a href="${c.h}"><div class="ph"><img src="img/modelos/${c.i}.webp" alt="" loading="lazy"></div><b>${esc(c.n)}</b>${c.t?`<span class="tag">${esc(c.t)}</span>`:""}</a>`).join("");
+
+/* lançamento */
+$("#launch-pair").innerHTML = LANCAMENTO.map(l=>`
+  <div class="lcard reveal">
+    <div class="ph"><img src="${l.img}" alt="${esc(l.modelo)}" loading="lazy"></div>
+    <h3>${esc(l.modelo)}</h3>
+    <p>Lacrado. Consulte cores e capacidades.</p>
+    <a class="pill" target="_blank" href="${wa(`Olá! Quero saber o preço do ${l.modelo}.`)}">Consultar preço</a>
+    <small>Aceitamos seu iPhone na troca</small>
+  </div>`).join("");
+
+/* novos */
+$("#grid-novos").innerHTML = NOVOS.map(m=>`
+  <article class="card reveal">
+    <div class="tag">Lacrado</div>
+    <div class="ph"><img src="${img(m)}" alt="${esc(m)}" loading="lazy"></div>
+    <h3>${esc(m)}</h3>
+    <div class="specs">Novo, na caixa</div>
+    <div class="foot">
+      <div class="price">Preço<b>Sob consulta</b></div>
+      <a class="pill" target="_blank" href="${wa(`Olá! Quero saber preço e cores do ${m} lacrado.`)}">Consultar</a>
+    </div>
+  </article>`).join("");
+
+/* seminovos */
+let filtroGer = "todos";
+const gers = [...new Set(SEMINOVOS.map(s=>geracao(s.modelo)))].sort((a,b)=>a-b);
+$("#chips").innerHTML = [`<button class="chip on" data-g="todos">Todos</button>`, ...gers.map(g=>`<button class="chip" data-g="${g}">iPhone ${g}</button>`)].join("");
+$("#chips").addEventListener("click",e=>{
+  const b=e.target.closest(".chip"); if(!b) return;
+  filtroGer=b.dataset.g;
+  document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c===b));
+  render();
+});
+
+$("#q").addEventListener("input",()=>render());
+$("#sort").addEventListener("change",()=>render());
+
+function cardSemi(s){
+  const cor = CORES[s.cor] || "#ccc";
+  const msg = `Olá! Tenho interesse no ${s.modelo} ${s.gb}GB ${s.cor}, bateria ${s.bateria}%, por ${brl(s.preco)}. Ainda está disponível?`;
+  return `<article class="card">
+    <div class="tag semi">Seminovo</div>
+    <div class="ph"><img src="${img(s.modelo)}" alt="${esc(s.modelo)}" loading="lazy"></div>
+    <h3>${esc(s.modelo)}</h3>
+    <div class="specs"><span>${s.gb >= 1024 ? s.gb/1024+" TB" : s.gb+" GB"}</span><span class="sw"><i style="background:${cor}"></i>${esc(s.cor)}</span></div>
+    <div class="batt"><div class="row"><span>Saúde da bateria</span><b>${s.bateria}%</b></div><div class="bar"><i class="${s.bateria<85?"mid":""}" style="width:${s.bateria}%"></i></div></div>
+    ${s.selo?`<span class="badge">${esc(s.selo)}</span>`:""}
+    <div class="foot">
+      <div class="price">À vista<b>${brl(s.preco)}</b></div>
+      <a class="pill" target="_blank" href="${wa(msg)}">Tenho interesse</a>
+    </div>
+  </article>`;
+}
+function render(){
+  const q = $("#q").value.trim().toLowerCase();
+  let list = SEMINOVOS.filter(s=>
+    (filtroGer==="todos" || geracao(s.modelo)===filtroGer) &&
+    (!q || `${s.modelo} ${s.gb}gb ${s.gb} gb ${s.cor}`.toLowerCase().includes(q)));
+  const o = $("#sort").value;
+  if(o==="menor") list.sort((a,b)=>a.preco-b.preco);
+  else if(o==="maior") list.sort((a,b)=>b.preco-a.preco);
+  else if(o==="bateria") list.sort((a,b)=>b.bateria-a.bateria);
+  else list.sort((a,b)=>geracao(b.modelo)-geracao(a.modelo) || b.preco-a.preco);
+  $("#count").textContent = `${list.length} ${list.length===1?"aparelho disponível":"aparelhos disponíveis"}`;
+  $("#grid-semi").innerHTML = list.length ? list.map(cardSemi).join("") : `<div class="empty">Nenhum aparelho com esse filtro. <a href="${geral}" target="_blank">Pergunte pelo WhatsApp</a>.</div>`;
+}
+render();
+
+/* ---------- animações ---------- */
+const calma = matchMedia("(prefers-reduced-motion: reduce)").matches;
+document.querySelectorAll(".cats a").forEach((a,i)=>a.style.setProperty("--i",i));
+
+/* aparecer ao rolar (com efeito cascata nos cards) */
+const io = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+function observar(root=document){
+  root.querySelectorAll(".reveal:not(.in)").forEach(el=>io.observe(el));
+}
+function cascata(grid){
+  const cols = getComputedStyle(grid).gridTemplateColumns.split(" ").length || 1;
+  [...grid.children].forEach((c,i)=>c.style.setProperty("--d",(i%cols)*0.08+"s"));
+}
+["#grid-novos","#tiles","#launch-pair"].forEach(s=>cascata($(s)));
+document.querySelectorAll(".why .reveal").forEach((el,i)=>el.style.setProperty("--d",i*.1+"s"));
+const renderOriginal = render;
+render = function(){
+  renderOriginal();
+  const g=$("#grid-semi");
+  g.querySelectorAll(".card").forEach(c=>c.classList.add("reveal"));
+  cascata(g); observar(g);
+  requestAnimationFrame(()=>g.querySelectorAll(".card").forEach(c=>{
+    const r=c.getBoundingClientRect(); if(r.top<innerHeight) c.classList.add("in");
+  }));
+};
+render();
+observar();
+
+/* efeitos presos à rolagem: zoom, subida e parallax */
+const lim = v => Math.max(0,Math.min(1,v));
+const suave = t => 1-Math.pow(1-t,3);
+const efeitos = [];
+const launchImg = $(".launch-img");
+if(launchImg) efeitos.push({el:launchImg,f:(r,vh)=>{
+  const e=suave(lim((vh-r.top)/(vh*.85)));
+  return `translateY(${(1-e)*90}px) scale(${.8+.2*e})`;
+}});
+document.querySelectorAll(".tile .ph img, .lcard .ph img").forEach(img=>efeitos.push({el:img,box:img.closest(".tile,.lcard"),f:(r,vh)=>{
+  const e=suave(lim((vh-r.top)/(vh*.75)));
+  return `translateY(${(1-e)*70}px) scale(${.86+.14*e})`;
+}}));
+document.querySelectorAll('.store [data-scroll="zoom"] img').forEach(img=>efeitos.push({el:img,box:img.parentElement,f:(r,vh)=>{
+  const e=lim((vh-r.top)/(vh+r.height*.5));
+  return `scale(${1.22-.22*suave(e)})`;
+}}));
+document.querySelectorAll('.store [data-scroll^="up"] img').forEach((img,i)=>efeitos.push({el:img,box:img.parentElement,f:(r,vh)=>{
+  const p=lim((vh-r.top)/(vh+r.height));
+  return `translateY(${(.5-p)*(i?80:50)}px) scale(1.14)`;
+}}));
+document.querySelectorAll('.store figure').forEach((fig,i)=>{fig.classList.add("reveal");fig.style.setProperty("--d",(i?.1*i:0)+"s");io.observe(fig)});
+
+let pedido=false;
+function animar(){
+  pedido=false;
+  const vh=innerHeight;
+  for(const x of efeitos){
+    const r=(x.box||x.el).getBoundingClientRect();
+    if(r.bottom<-200||r.top>vh+200) continue;
+    x.el.style.transform=x.f(r,vh);
+  }
+}
+if(!calma){
+  addEventListener("scroll",()=>{if(!pedido){pedido=true;requestAnimationFrame(animar)}},{passive:true});
+  addEventListener("resize",animar);
+  animar();
+}
+
+/* aba ativa */
+const tabs=[...document.querySelectorAll("#tabs a")];
+const so = new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting) tabs.forEach(t=>t.classList.toggle("on",t.getAttribute("href")==="#"+e.target.id));
+}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelector(".hero").id="inicio";
+["inicio","iphone","lancamento","novos","seminovos","mais","loja"].forEach(id=>so.observe(document.getElementById(id)));
+</script>
+</body>
+</html>
